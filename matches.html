@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matches - Football Agency Sierra Leone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="page-body">
+    <!-- Back Button -->
+    <a href="index.html" class="back-button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 19-7-7 7-7"></path>
+            <path d="M19 12H5"></path>
+        </svg>
+        Back to Home
+    </a>
+
+    <main class="page-main">
+        <div class="container">
+            <header class="page-header">
+                <h1 class="page-title">Matches</h1>
+                <p class="page-description">Follow our players' matches and track their performance throughout the season</p>
+            </header>
+
+            <!-- Stats Cards -->
+            <div class="match-stats">
+                <div class="stat-card">
+                    <span class="stat-card-number">6</span>
+                    <span class="stat-card-label">Total Matches</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-card-number">3</span>
+                    <span class="stat-card-label">Upcoming</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-card-number">3</span>
+                    <span class="stat-card-label">Completed</span>
+                </div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="match-filters">
+                <button class="filter-btn active" data-filter="all">All Matches</button>
+                <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <!-- Matches List -->
+            <div class="matches-list" id="matchesList">
+                <!-- Match 1 - Upcoming -->
+                <div class="match-card" data-status="upcoming" data-id="match-1">
+                    <div class="match-header">
+                        <div class="match-league">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                                <path d="M4 22h16"></path>
+                                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                            </svg>
+                            <span>Sierra Leone Premier League</span>
+                        </div>
+                        <span class="match-status status-upcoming">Upcoming</span>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\Freetown FC.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">FC Freetown</span>
+                        </div>
+                        <div class="match-vs">VS</div>
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\East End Lions.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">East End United</span>
+                        </div>
+                    </div>
+                    <div class="match-details">
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                                <line x1="16" x2="16" y1="2" y2="6"></line>
+                                <line x1="8" x2="8" y1="2" y2="6"></line>
+                                <line x1="3" x2="21" y1="10" y2="10"></line>
+                            </svg>
+                            <span>Tuesday, March 25, 2025</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>15:00</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>National Stadium, Freetown</span>
+                        </div>
+                    </div>
+                    <div class="match-actions">
+                        <button class="watch-btn" href="https://youtu.be/MwtBxlmoo8I?si=Gek-Ir9TIHQb7iNW">Watch Highlights</button>
+                        <button class="favorite-match-btn" data-match="FC Freetown vs East End United">☆ Favorite</button>
+                    </div>
+                </div>
+
+                <!-- Match 2 - Upcoming -->
+                <div class="match-card" data-status="upcoming" data-id="match-2">
+                    <div class="match-header">
+                        <div class="match-league">
+                            <svg xmlns="http://www.w3.org/h2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                                <path d="M4 22h16"></path>
+                                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                            </svg>
+                            <span>Sierra Leone Premier League</span>
+                        </div>
+                        <span class="match-status status-upcoming">Upcoming</span>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\Bo Rangers.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">Bo Rangers</span>
+                        </div>
+                        <div class="match-vs">VS</div>
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\East End Lions.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">Lions FC</span>
+                        </div>
+                    </div>
+                    <div class="match-details">
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                                <line x1="16" x2="16" y1="2" y2="6"></line>
+                                <line x1="8" x2="8" y1="2" y2="6"></line>
+                                <line x1="3" x2="21" y1="10" y2="10"></line>
+                            </svg>
+                            <span>Friday, March 28, 2025</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>18:00</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Bo Stadium</span>
+                        </div>
+                    </div>
+                    <div class="match-actions">
+                        <button class="watch-btn" data-video="">Watch Highlights</button>
+                        <button class="favorite-match-btn" data-match="Bo Rangers vs Lions FC">☆ Favorite</button>
+                    </div>
+                </div>
+
+                <!-- Match 3 - Upcoming -->
+                <div class="match-card" data-status="upcoming" data-id="match-3">
+                    <div class="match-header">
+                        <div class="match-league">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                                <path d="M4 22h16"></path>
+                                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                            </svg>
+                            <span>Sierra Leone Premier League</span>
+                        </div>
+                        <span class="match-status status-upcoming">Upcoming</span>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\Mighty Black Pool.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">Mighty Blackpool</span>
+                        </div>
+                        <div class="match-vs">VS</div>
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\Diamond Stars.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">Diamond Stars</span>
+                        </div>
+                    </div>
+                    <div class="match-details">
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                                <line x1="16" x2="16" y1="2" y2="6"></line>
+                                <line x1="8" x2="8" y1="2" y2="6"></line>
+                                <line x1="3" x2="21" y1="10" y2="10"></line>
+                            </svg>
+                            <span>Wednesday, April 2, 2025</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>16:30</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>National Stadium, Freetown</span>
+                        </div>
+                    </div>
+                    <div class="match-actions">
+                        <button class="watch-btn" data-video="">Watch Highlights</button>
+                        <button class="favorite-match-btn" data-match="Mighty Blackpool vs Diamond Stars">☆ Favorite</button>
+                    </div>
+                </div>
+
+                <!-- Match 4 - Completed -->
+                <div class="match-card" data-status="completed" data-id="match-4">
+                    <div class="match-header">
+                        <div class="match-league">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                                <path d="M4 22h16"></path>
+                                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                            </svg>
+                            <span>Sierra Leone Premier League</span>
+                        </div>
+                        <span class="match-status status-final">Final</span>
+                    </div>
+                    <div class="match-teams match-teams-result">
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\Freetown FC.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">FC Freetown</span>
+                            <span class="team-score">3</span>
+                        </div>
+                        <div class="match-divider">-</div>
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\Mighty Black Pool.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">Mighty Blackpool</span>
+                            <span class="team-score">1</span>
+                        </div>
+                    </div>
+                    <div class="match-details">
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                                <line x1="16" x2="16" y1="2" y2="6"></line>
+                                <line x1="8" x2="8" y1="2" y2="6"></line>
+                                <line x1="3" x2="21" y1="10" y2="10"></line>
+                            </svg>
+                            <span>Saturday, March 15, 2025</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>16:00</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>National Stadium, Freetown</span>
+                        </div>
+                    </div>
+                    <div class="match-actions">
+                        <button class="watch-btn" data-video="dQw4w9WgXcQ">Watch Highlights</button>
+                        <button class="favorite-match-btn" data-match="FC Freetown vs Mighty Blackpool">☆ Favorite</button>
+                    </div>
+                </div>
+
+                <!-- Match 5 - Completed -->
+                <div class="match-card" data-status="completed" data-id="match-5">
+                    <div class="match-header">
+                        <div class="match-league">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                                <path d="M4 22h16"></path>
+                                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                            </svg>
+                            <span>Sierra Leone Premier League</span>
+                        </div>
+                        <span class="match-status status-final">Final</span>
+                    </div>
+                    <div class="match-teams match-teams-result">
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\East End Lions.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">Lions FC</span>
+                            <span class="team-score">2</span>
+                        </div>
+                        <div class="match-divider">-</div>
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\Bo Rangers.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">Bo Rangers</span>
+                            <span class="team-score">2</span>
+                        </div>
+                    </div>
+                    <div class="match-details">
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                                <line x1="16" x2="16" y1="2" y2="6"></line>
+                                <line x1="8" x2="8" y1="2" y2="6"></line>
+                                <line x1="3" x2="21" y1="10" y2="10"></line>
+                            </svg>
+                            <span>Sunday, March 10, 2025</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>15:30</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Siaka Stevens Stadium</span>
+                        </div>
+                    </div>
+                    <div class="match-actions">
+                        <button class="watch-btn" data-video="3JZ_D3ELwOQ">Watch Highlights</button>
+                        <button class="favorite-match-btn" data-match="Lions FC vs Bo Rangers">☆ Favorite</button>
+                    </div>
+                </div>
+
+                <!-- Match 6 - Completed -->
+                <div class="match-card" data-status="completed" data-id="match-6">
+                    <div class="match-header">
+                        <div class="match-league">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                                <path d="M4 22h16"></path>
+                                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                            </svg>
+                            <span>Community Cup Round of 16</span>
+                        </div>
+                        <span class="match-status status-final">Final</span>
+                    </div>
+                    <div class="match-teams match-teams-result">
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public/East End Lions.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">East End United</span>
+                            <span class="team-score">1</span>
+                        </div>
+                        <div class="match-divider">-</div>
+                        <div class="team">
+                            <div class="team-flag">
+                                <img src="public\Kambo Eagles.webp" alt="Team Flag">
+                            </div>
+                            <span class="team-name">Kamboi Eagles</span>
+                            <span class="team-score">0</span>
+                        </div>
+                    </div>
+                    <div class="match-details">
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                                <line x1="16" x2="16" y1="2" y2="6"></line>
+                                <line x1="8" x2="8" y1="2" y2="6"></line>
+                                <line x1="3" x2="21" y1="10" y2="10"></line>
+                            </svg>
+                            <span>Wednesday, March 5, 2025</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>14:00</span>
+                        </div>
+                        <div class="match-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Kenema Stadium</span>
+                        </div>
+                    </div>
+                    <div class="match-actions">
+                        <button class="watch-btn" data-video="V-_O7nl0Ii0">Watch Highlights</button>
+                        <button class="favorite-match-btn" data-match="East End United vs Kamboi Eagles">☆ Favorite</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal" aria-hidden="true">
+        <div class="video-overlay" id="videoOverlay"></div>
+        <div class="video-content">
+            <button class="modal-close" id="videoClose" aria-label="Close video">✕</button>
+            <div class="video-container" id="videoContainer">
+                <iframe id="videoIframe" width="100%" height="400" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

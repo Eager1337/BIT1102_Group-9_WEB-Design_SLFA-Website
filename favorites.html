@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorites - Football Agency Sierra Leone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-body">
+  <a href="index.html" class="back-button">← Back to Home</a>
+  <main class="page-main">
+    <div class="container">
+      <header class="page-header">
+        <h1 class="page-title">My Favorites</h1>
+        <p class="page-description">Quick access to the players and matches you marked as favorites.</p>
+      </header>
+
+      <section class="favorites-section">
+        <h2>Players</h2>
+        <ul id="favPlayers" class="simple-list"></ul>
+
+        <h2 style="margin-top:24px">Matches</h2>
+        <ul id="favMatches" class="simple-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const favPlayers = JSON.parse(localStorage.getItem('favoritePlayers') || '[]')
+    const favMatches = JSON.parse(localStorage.getItem('favoriteMatches') || '[]')
+
+    const pList = document.getElementById('favPlayers')
+    const mList = document.getElementById('favMatches')
+
+    if (favPlayers.length === 0) {
+      pList.innerHTML = '<li>No favorite players yet.</li>'
+    } else {
+      pList.innerHTML = favPlayers.map(p => `<li><a href="players.html">${p}</a></li>`).join('')
+    }
+
+    if (favMatches.length === 0) {
+      mList.innerHTML = '<li>No favorite matches yet.</li>'
+    } else {
+      mList.innerHTML = favMatches.map(m => `<li>${m}</li>`).join('')
+    }
+  </script>
+</body>
+</html>

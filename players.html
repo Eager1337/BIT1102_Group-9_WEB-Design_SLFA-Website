@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Players - Football Agency Sierra Leone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="page-body">
+    <!-- Back Button -->
+    <a href="index.html" class="back-button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 19-7-7 7-7"></path>
+            <path d="M19 12H5"></path>
+        </svg>
+        Back to Home
+    </a>
+
+    <main class="page-main">
+        <div class="container">
+            <header class="page-header">
+                <h1 class="page-title">Our Players</h1>
+                <p class="page-description">Meet the exceptional talent we represent. Each player brings unique skills, dedication, and the dream of reaching the world stage.</p>
+            </header>
+
+            <!-- Search and Filter -->
+            <div class="filter-section">
+                <div class="search-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.3-4.3"></path>
+                    </svg>
+                    <input type="text" id="playerSearch" placeholder="Search players by name...">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="forward">Forward</button>
+                    <button class="filter-btn" data-filter="midfielder">Midfielder</button>
+                    <button class="filter-btn" data-filter="defender">Defender</button>
+                    <button class="filter-btn" data-filter="goalkeeper">Goalkeeper</button>
+                </div>
+            </div>
+
+            <!-- Players Grid -->
+            <div class="players-grid" id="playersGrid">
+                <!-- Player Card 1 -->
+                <div class="player-card" data-position="forward">
+                    <div class="player-image">
+                        <img src="public\augustus-2024-g-1200.webp" alt="Mohamed Kamara">
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">Mohamed Kamara</h3>
+                        <div class="player-details">
+                            <span class="player-position position-forward">Forward</span>
+                            <span class="player-age">Age 21</span>
+                            <span class="player-height">1.82m</span>
+                        </div>
+                        <div class="player-club">
+                            <span class="club-name">FC Freetown</span>
+                            <span class="club-country">Sierra Leone</span>
+                        </div>
+                        <div class="player-actions">
+                            <a class="wiki-link" href="https://en.wikipedia.org/wiki/Special:Search?search=Mohamed+Kamara" target="_blank" rel="noopener">Wikipedia</a>
+                            <button class="favorite-player-btn" data-player="Mohamed Kamara">☆ Favorite</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Player Card 2 -->
+                <div class="player-card" data-position="midfielder">
+                    <div class="player-image">
+                        <img src="public\african-football-attacking-midfielder.jpg" alt="Abdul Sesay">
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">Abdul Sesay</h3>
+                        <div class="player-details">
+                            <span class="player-position position-midfielder">Midfielder</span>
+                            <span class="player-age">Age 23</span>
+                            <span class="player-height">1.78m</span>
+                        </div>
+                        <div class="player-club">
+                            <span class="club-name">Lions FC</span>
+                            <span class="club-country">Sierra Leone</span>
+                        </div>
+                        <div class="player-actions">
+                            <a class="wiki-link" href="https://en.wikipedia.org/wiki/Special:Search?search=Abdul+Sesay" target="_blank" rel="noopener">Wikipedia</a>
+                            <button class="favorite-player-btn" data-player="Abdul Sesay">☆ Favorite</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Player Card 3 -->
+                <div class="player-card" data-position="defender">
+                    <div class="player-image">
+                        <img src="public\african-football-defender.jpg" alt="Ibrahim Koroma">
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">Ibrahim Koroma</h3>
+                        <div class="player-details">
+                            <span class="player-position position-defender">Defender</span>
+                            <span class="player-age">Age 19</span>
+                            <span class="player-height">1.85m</span>
+                        </div>
+                        <div class="player-club">
+                            <span class="club-name">East End United</span>
+                            <span class="club-country">Sierra Leone</span>
+                        </div>
+                        <div class="player-actions">
+                            <a class="wiki-link" href="https://en.wikipedia.org/wiki/Special:Search?search=Ibrahim+Koroma" target="_blank" rel="noopener">Wikipedia</a>
+                            <button class="favorite-player-btn" data-player="Ibrahim Koroma">☆ Favorite</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Player Card 4 -->
+                <div class="player-card" data-position="goalkeeper">
+                    <div class="player-image">
+                        <img src="public\african-football-goalkeeper.jpg" alt="Alimamy Bangura">
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">Alimamy Bangura</h3>
+                        <div class="player-details">
+                            <span class="player-position position-goalkeeper">Goalkeeper</span>
+                            <span class="player-age">Age 22</span>
+                            <span class="player-height">1.88m</span>
+                        </div>
+                        <div class="player-club">
+                            <span class="club-name">Mighty Blackpool</span>
+                            <span class="club-country">Sierra Leone</span>
+                        </div>
+                        <div class="player-actions">
+                            <a class="wiki-link" href="https://en.wikipedia.org/wiki/Special:Search?search=Alimamy+Bangura" target="_blank" rel="noopener">Wikipedia</a>
+                            <button class="favorite-player-btn" data-player="Alimamy Bangura">☆ Favorite</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Player Card 5 -->
+                <div class="player-card" data-position="forward">
+                    <div class="player-image">
+                        <img src="public\african-soccer-winger.jpg" alt="Saidu Mansaray">
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">Saidu Mansaray</h3>
+                        <div class="player-details">
+                            <span class="player-position position-forward">Forward</span>
+                            <span class="player-age">Age 20</span>
+                            <span class="player-height">1.80m</span>
+                        </div>
+                        <div class="player-club">
+                            <span class="club-name">Bo Rangers</span>
+                            <span class="club-country">Sierra Leone</span>
+                        </div>
+                        <div class="player-actions">
+                            <a class="wiki-link" href="https://en.wikipedia.org/wiki/Special:Search?search=Saidu+Mansaray" target="_blank" rel="noopener">Wikipedia</a>
+                            <button class="favorite-player-btn" data-player="Saidu Mansaray">☆ Favorite</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Player Card 6 -->
+                <div class="player-card" data-position="defender">
+                    <div class="player-image">
+                        <img src="public\african-soccer-defender.jpg" alt="Osman Kakay">
+                    </div>
+                    <div class="player-info">
+                        <h3 class="player-name">Osman Kakay</h3>
+                        <div class="player-details">
+                            <span class="player-position position-defender">Defender</span>
+                            <span class="player-age">Age 24</span>
+                            <span class="player-height">1.83m</span>
+                        </div>
+                        <div class="player-club">
+                            <span class="club-name">Kamboi Eagles</span>
+                            <span class="club-country">Sierra Leone</span>
+                        </div>
+                        <div class="player-actions">
+                            <a class="wiki-link" href="https://en.wikipedia.org/wiki/Special:Search?search=Osman+Kakay" target="_blank" rel="noopener">Wikipedia</a>
+                            <button class="favorite-player-btn" data-player="Osman Kakay">☆ Favorite</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Player Detail Modal -->
+    <div class="player-modal" id="playerModal" aria-hidden="true">
+        <div class="player-overlay" id="playerOverlay"></div>
+        <div class="player-content">
+            <button class="modal-close" id="playerClose">✕</button>
+            <div id="playerDetails"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
